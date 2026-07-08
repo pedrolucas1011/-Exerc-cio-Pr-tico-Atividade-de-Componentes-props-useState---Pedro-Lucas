@@ -1,0 +1,4 @@
+Nível 1 — Básico (componentes + useState)                                                                                                                                          
+  1. Adicionar as operações restantes — criar funções subtrair, multiplicar e dividir, e adicionar os <Botao /> correspondentes   
+  2. Botão "Limpar" — criar um botão que reseta os dois campos e o resultado para o estado inicial                                                          2. Botão "Limpar" — criar um botão que reseta os dois campos e o resultado para o estado inicial                                                                                
+  3. Tratar divisão por zero — exibir uma mensagem de erro quando o valor 2 for zero na divisão
