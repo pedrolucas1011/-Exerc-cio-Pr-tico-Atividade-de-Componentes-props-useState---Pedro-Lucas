@@ -14,8 +14,6 @@ function App() {
     setResultado(num1 + num2)
   }
 
-  // TODO: Crie as funcoes subtrair, multiplicar e dividir
-  // e adicione novos <Botao /> para cada operacao
 
   return (
     <div className="calculadora">
@@ -28,13 +26,9 @@ function App() {
 
       <div className="botoes">
         <Botao texto="+" onClick={somar} />
-        {/* TODO: Adicione mais botoes aqui */}
       </div>
 
-      <div className="botoes">
-        <Botao texto="+" onClick={somar} />
-        {/* TODO: Adicione mais botoes aqui */}
-      </div>
+     
 
       {resultado !== null && (
         <div className="resultado">
