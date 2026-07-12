@@ -92,3 +92,15 @@
   font-weight: 500;
   color: #333;
 }
+
+.botoes div {
+  margin-bottom: 10px;
+}
+
+.botoes button {
+  width: 150px; 
+  padding: 12px; 
+  font-size: 18px;
+  background-color: rgb(146, 33, 146);
+  color: white; 
+}
